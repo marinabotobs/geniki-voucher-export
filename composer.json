@@ -1,6 +1,10 @@
 {
+    "name": "obs/geniki-voucher-export",
+    "description": "Export Geniki Taxydromiki voucher numbers from WooCommerce order notes.",
+    "type": "wordpress-plugin",
+    "license": "proprietary",
     "require": {
-        "php": "^7.4",
-        "phpoffice/phpspreadsheet": "1.25.2"
+        "php": ">=7.4",
+        "ext-zip": "*"
     }
 }
